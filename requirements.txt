@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+python-chess
+torch
