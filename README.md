@@ -1,6 +1,6 @@
 # srikarsai-hub-square-one
 # Square One: Task 1 (Chess Elo prediction)
-**Name:** <Ravipati Srikar Sai>  |  **Roll number:** <260102075>
+**Name:** <Ravipati_Srikar_Sai>  |  **Roll number:** <260102075>
 
 ## Overview
 Predicts white_elo and black_elo from the move sequences and game metadata.
